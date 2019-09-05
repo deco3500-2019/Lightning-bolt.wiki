@@ -161,7 +161,7 @@ _Support - What support do we have from others?_
 * Conducted brainstorming
 * Previously implemented designs
 
-####Challenges/Capabilities Required
+#### Challenges/Capabilities Required
 _Challenges - What problems stand in our way?_
 * Understanding depression itself and the detailed causes of it
 * Understanding how to implement the application to be effective and accessible to users
