@@ -145,7 +145,7 @@ Result:
 　●　Improve communication skills  
  
 ## SCOR_ Analysis
-#### *Strengths/Services/Support
+#### Strengths/Services/Support
 _Strengths - What are our strengths?_ 
 * Depression being well known topic, high awareness
 * High potential to gain interests from users
