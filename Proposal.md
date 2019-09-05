@@ -12,7 +12,7 @@ Moreover, depression may worsen if not perceived and treated properly. As is sta
 
 Social media is ubiquitous; 72% of Australians (18 million people) are active users (“Digital 2019: Australia Social Media Usage Is Growing - We Are Social Australia” 2019). It has a number of benefits; it enables near-instant communication to many people at once from anywhere, it allows people otherwise affected by social anxiety to communicate with other people, and it connects people who would otherwise have neither cause nor manner to meet.  
 
-However, social media also has a darker side. Over-reliance on social media to communicate can further isolate someone and erode face-to-face social skills even more. Use of social media to follow specific people can result in overinflated perceptions, leading to self-esteem issues (Tandoc, Ferrucci, and Duffy 2015). Communication from anywhere, at any time, allows abuse to follow people into otherwise safe spaces. These factors lead to elevated stress, isolation, and deterioration in mental health. Given how widespread social media is, it stands to reason that the effect of an intervention in this area could have on depression is significant.  
+However, social media also has a darker side. Over-reliance on social media to communicate can further isolate someone and erode face-to-face social skills even more. Use of social media to follow specific people can result in overinflated perceptions, leading to self-esteem issues (Tandoc, Ferrucci, and Duffy 2015). Communication from anywhere, at any time, allows abuse to follow people into otherwise safe spaces. These factors lead to elevated stress, isolation, and deterioration in mental health. Given how widespread social media is, it stands to reason that the effect of an intervention in this area could have on depression is significant. Moreover, We have researched about previous attempts towards depression that will be discussed later. 
 
 ## Design Opportunity
 The aim of the project is to enable people to test and understand their depression level and provide them with a private and flexible way to seek help. Our research suggests that social media is a large driver of depression and other mental illnesses, so to maximise the impact of the solution we will target social media users.   
@@ -25,13 +25,17 @@ Through the application, the users can test their mental state, take snapshots o
 #### Intended audience 
 Our intended audience includes social media users with depression and potential risk of depression from excessive social media usage as well as the mental health therapists.  
 
-#### User Characteristics
-* Posting negative emotion stories frequently
-* Have intention of suicide through posts on social media
+
+Research (Beyond Blue, 2019) has shown that there are possible characteristics about people having depression from behaviour and physical aspects:
 * Isolated from families and friends
 * Stay online for a long period of time
 * Have bad habit of routine (sleeping issues)
-* Significant weight loss or gain  
+* Significant weight loss or gain
+
+The below two characteristics are possible behaviour of people having depression through personal observation:
+* Posting negative emotion stories frequently
+* Have intention of suicide through posts on social media
+
 
 #### Prior work
 **Pacifica**  
@@ -93,6 +97,14 @@ Time: Week 13
 
 Result:   
 * Well-prepared for the showcase with final prototype and the media to support our concept  
+
+#### Interviews Plan
+|                   | Target Audience                                                                                                                                  | Features to test                                                                                                                                                                                                                                                                                                                                                                     | Results                                                                                                                                                                                                                                                                       |
+|-------------------|--------------------------------------------------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Phase 1 Interview | 12 participants <br> • People have or had depression due to social media(ideally)  <br> • People having a close relationship with people having depression | • Semi-structured interview about people having depression  <br> • The reason they are using social media (ex, peer influence)  <br> • The frequency of using social media  <br> • The reason that cause depression (ex, cyberbullying) <br>  • Introduce the technology to the participants  <br> • Whether the technology help them and will they use it  <br> • Suggestions on the functionality about the technology | • Better identify our target users and understand their essential needs  <br> • Analyse and gain insights of the results from the interviews  <br> • Specify our core feature and what is important to our target user <br>  • Develop a low fidelity prototype that contains the core features |
+|                   | 10 participants that have the previous defined characteristics (possible previous interviewees)                                                  | • Testing on the core functionality:  <br> • Testing on their depression level and give advice to users based on the testing results  <br> • Suggest therapists to users  <br> • Writing journals about their social media reflections   <br> • Further suggestions on the functionality and design on the app                                                                                               | • Whether they will keep recording journals  <br>  • Whether writing journals is helpful for their situation  <br> • Whether they are willing to use the app to document and share their situation  <br> • The UI design of the app                                                              |
+|                   | 10 participants that have the previous defined characteristics (possible previous interviewees)                                                  | • Testing on the revised previous features including journal and testing mechanism  <br> • Connect the users and the therapists                                                                                                                                                                                                                                                            | • Whether the functionalities encourage people to seek help and document their emotions towards social media                                                                                                                                                                  |
+
 
 ## Team
 🤔 **Raymond Kiss**   
@@ -211,6 +223,7 @@ _Returns/Rewards -What is the business value of each opportunity and risk?_
 Beck, A. T., G. Brown, R. J. Berchick, B. L. Stewart, and R. A. Steer. 1990. “Relationship between Hopelessness and  
   Ultimate Suicide: A Replication with Psychiatric Outpatients.”  
   The American Journal of Psychiatry 147 (2): 190–95.  
+“Signs and Symptons” 2019. Beyond Blue. Accessed September 5, 2019. https://docs.google.com/document/d/1WGntFjxmODStEegy_0u1MGlJ4Q_NQ5i8LybfYbVNf4Q/edit#
 “Statistics.” n.d. Beyond Blue. Accessed September 4, 2019.  
   https://www.beyondblue.org.au/media/statistics.  
 “Digital 2019: Australia Social Media Usage Is Growing - We Are Social Australia.” 2019. We Are Social Australia.  
@@ -226,4 +239,3 @@ Tandoc, Edson C., Patrick Ferrucci, and Margaret Duffy. 2015. “Facebook Use, E
   https://www.beyondblue.org.au/the-facts.  
 Wagner, K. 2018. Presidential Address: Depression Awareness and Screening in Children and Adolescents. Journal of the  
   American Academy of Child & Adolescent Psychiatry, 57(1), 6-7.
-
