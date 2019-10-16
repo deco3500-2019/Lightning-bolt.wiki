@@ -90,17 +90,16 @@ Frequency of use: 2-3 hours per day
 * Write diaries with friends 
 * Set notification time 
 * Cooperate with other business: free stress ball/points after continuously using the app
+* Notification allows motivation 
+* Expressive writing instead of journal writing 
+* Reading certain books 
 
-Notification allows motivation 
-Expressive writing instead of journal writing 
-Reading certain books 
-
-Features 
-Private Diary 
-Diary with friends
-Connect with the support group - life line, beyond blue, therapists 
-Different topic every day - prompt 
-Notification 
-Tangible reward system 
+## Features 
+* Private Diary 
+* Diary with friends
+* Connect with the support group - life line, beyond blue, therapists 
+* Different topic every day - prompt 
+* Notification 
+* Tangible reward system 
 
 
