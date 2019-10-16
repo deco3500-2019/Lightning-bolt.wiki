@@ -16,8 +16,8 @@ Research found out that it was....
 * Medium-fidelity Prototype 1 (Sheryl)
 Interactive prototype screenshots:
 
-## ![Pacifica sample images](https://i.pinimg.com/originals/66/ae/b0/66aeb00e9a9d85091fd903e9cf2a9f97.png)
-https://www.pinterest.com.au/pin/615163630329181461/  
+## ![Pacifica sample images](nnhttps://i.pinimg.com/originals/66/ae/b0/66aeb00e9a9d85091fd903e9cf2a9f97.png)
+https://nnwww.pinterest.com.au/pin/615163630329181461/  
 
 
 * Interview x2
