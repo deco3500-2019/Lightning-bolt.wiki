@@ -14,14 +14,17 @@ Conclusion
 Research found out that it was.... 
 
 * Medium-fidelity Prototype 1 (Sheryl)
-Interactive prototype link: 
+Interactive prototype screenshots:
+
+## ![Pacifica sample images](https://i.pinimg.com/originals/66/ae/b0/66aeb00e9a9d85091fd903e9cf2a9f97.png)
+https://www.pinterest.com.au/pin/615163630329181461/  
+
 
 * Interview x2
 
 Link to interview summary - https://github.com/deco3500-2019/Lightning-bolt/wiki/Interview-Summary-1
 
-* Stand-up (have difficulties with finding proper interviewees
-
+* Stand-up (have difficulties with finding proper interviewees)
 
 
 
