@@ -18,7 +18,5 @@ Resaeachto support user to therapist
 Standup
 
 
-Interview results: 
-
-* Link to results - 
-* Link to results - 
+Link to interview summary - https://github.com/deco3500-2019/Lightning-bolt/wiki/Interview-Summary-1
+ 
