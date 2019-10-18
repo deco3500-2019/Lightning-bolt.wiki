@@ -1,4 +1,4 @@
-# Interview summary 1
+## Interview summary 1
 
 * People suffering from depression can easily get anxious and give up using the app
 * Avoid complicated layouts
@@ -22,11 +22,11 @@
 * Anonymity can help reach out
 * Consider adding an anonymous chat (with other users or a therapist/consultant) where users can share emotions without worries
 
-# Interview Summary 2
+## Interview Summary 2
 
 Frequency of use: 2-3 hours per day
 
-## Reasons of using social media:
+### Reasons of using social media:
 * Connecting people
 * Peer influence 
 * Looking for inspiration (positive people - yoga teacher) 
@@ -36,9 +36,9 @@ Frequency of use: 2-3 hours per day
 * Chatting with friends, family
 * Work: Article for work
 
-## Effects of social media:
+### Effects of social media:
 
-### Negative
+#### Negative
 * Compare with people’s filtered life (social, academic)
 * Compare with friends or strangers inferiority: When you see your friends hanging out 
 * When depressed, the frequency of using social media will increase
@@ -47,18 +47,18 @@ Frequency of use: 2-3 hours per day
 * Don’t want to get feedback (purely express himself) not confident due to peoples appearance & body shape afraid of not be engage with friends 
 * Care about too much of what people think of themselves
 * Anxiety of likes and comments
-### Positive 
+#### Positive 
 * See inspiring people 
 * Gain useful information/news
 * Improve herself from seeing others life 
 
-## Actions
+### Actions
 
 * Not really follow people and mute peoples' stories
 * Only follow close friends 
 * Self-adjusting 
 
-## App:
+### App:
 * Recording diaries not suitable for all people due to laziness
 * Create a community (choose whether to share your diary)
 * People with depression won’t likely to share with friends
@@ -70,7 +70,7 @@ Frequency of use: 2-3 hours per day
 * Connect to Brisbane Royal hospital
 * Student as therapist -> Unqualified suggestions, privacy issues
 
-## Features:
+### Features:
 * Calendar
 * Journal
 * Built-in stories (Other inspiration stories, quotes)
@@ -81,7 +81,7 @@ Frequency of use: 2-3 hours per day
 * 'Find a stranger to talk': may be psychology student
 * Simple way: Icon that represents peoples' moods, with just one press and brief discussions
 
-## Motivation:
+### Motivation:
 * Good user design (interface layout)
 * Give them topics to write about 
 * Diverse editing functions (text, image, stickers, videos)
@@ -94,7 +94,7 @@ Frequency of use: 2-3 hours per day
 * Expressive writing instead of journal writing 
 * Reading certain books 
 
-## Features 
+### Features 
 * Private Diary 
 * Diary with friends
 * Connect with the support group - life line, beyond blue, therapists 
