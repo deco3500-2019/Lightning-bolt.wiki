@@ -1,6 +1,8 @@
-# Article 1 
+## Article 1 
 
-## Source: https://repositori.upf.edu/bitstream/handle/10230/33315/freire_insci_towards.pdf?sequence=1&isAllowed=y
+### Source: 
+
+Link: https://repositori.upf.edu/bitstream/handle/10230/33315/freire_insci_towards.pdf?sequence=1&isAllowed=y
 
 ## Abstract:
 
@@ -14,11 +16,13 @@ The methods can be used to possibly detect people with depression on social medi
 
 Dimensionality reduction, text polarity, genetic algorithms
 
-# Article 2 
+## Article 2 
 
-## Source: https://onlinelibrary-wiley.com.ezproxy.library.uq.edu.au/doi/abs/10.1111/j.1471-6712.2011.00905.x
+### Source: 
 
 Online self‐help tools for the relatives of persons with depression – a feasibility study
+
+Link: https://onlinelibrary-wiley.com.ezproxy.library.uq.edu.au/doi/abs/10.1111/j.1471-6712.2011.00905.x
 
 ## Abstract: 
 
