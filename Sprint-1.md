@@ -7,7 +7,9 @@ Tasks done in sprint 1:
 
 * Research (Articles that support the effectiveness of online therapists)
 
-Article link: 
+Article link: ___ _________________
+
+* Creation of prototype 1. Link to prototype: ______ 
 
 Conclusion
 
