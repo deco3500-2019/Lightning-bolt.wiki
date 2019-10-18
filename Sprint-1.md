@@ -1,4 +1,6 @@
-Summary: What is the problem space and how did you address it?
+## Summary
+
+### What is the problem space and how did you address it?
 
 * Finding the correct users for testing.  Figured that it was difficult to find depressed people and how to identify them if they were.  Concluded to only test people who use social media
 
@@ -8,15 +10,15 @@ Summary: What is the problem space and how did you address it?
 
 * 
 					 								
-Process: How did you tackle this problem? Use images and extended captions to explain the design process and how your ideas evolved. Mention any limitations and relevant theory.
+## Process
 
 * Decided to make a prototype to grasp an idea of how the application is going to look like.  This was done by drawing out the interface on paper and designing a prototype on adobe xd.
 
-Tasks done in sprint 1: 
+### Tasks done in sprint 1: 
 
 * Research - Articles that support the effectiveness of online therapists
 
-Article link: ___ _________________
+Article link: https://github.com/deco3500-2019/Lightning-bolt/wiki/Research-1
 
 * Creation of medium-fidelity prototype. Link to the processes and creation of prototype: ______ 
 
@@ -26,11 +28,16 @@ Link to interview summary - https://github.com/deco3500-2019/Lightning-bolt/wiki
 
 * Stand-up (have difficulties with finding proper interviewees)
 
-Conclusion
+### Conclusion
 
-In this sprint, our team is still unsure about how the application is going to turn out, however through discussion of the prototype and the stand-up, we have a better knowledge on what to achieve next.  This includes going finding the right users to test the prototype and asking critical questions. 
+In this sprint, our team is still unsure about how the application is going to turn out.  However, through discussion of the prototype and the stand-up, we have a better knowledge on what to try to achieve next with the application.  This includes finding the right users to test the prototype and asking critical questions.  We have also allocated the future tasks according to each team member's strengths. 
 
+### Future goals
 
+* Complete user testing plan
+* Find users and test to receive user feedback
+* Create higher fidelity prototype using the feedback given
+* 
 
 
 
