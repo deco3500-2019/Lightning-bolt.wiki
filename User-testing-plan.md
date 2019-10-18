@@ -1,11 +1,11 @@
-# Goals/Objectives
+## Goals/Objectives
 
 To gain an insight of potential users’ opinions on the UI (layout, colour theme, navigation etc.) and its functionality
 To understand the application’s usability by potential users
 To understand how effective each function is in achieving the purpose of this application
 
 
-# Users
+## Users
 
 * Social media users
 * Possibly depressed people 
@@ -20,7 +20,7 @@ General breakdown of testing:
 5. Observe users’ if done with ease or not 
 6. Ask to complete questions on google form after completion of tasks
 
-# Method:
+## Method:
 
 Tester observes the users’ actions while asking to complete tasks.
 
@@ -29,7 +29,7 @@ Equipment: Interactive prototype, paper and pen to users just in case,
 Google form 
 
 
-# Tasks:
+## Tasks:
 
 * View and read Laura and Lily’s diary for 7th October
 * Go to settings 
@@ -38,7 +38,7 @@ Google form
 * View the information (Phone number etc.) on Red Cross 
 
 
-# Evaluation measures: 
+## Evaluation measures: 
 
 Data will be collected through observation during prototype testing and from google form after testing.
 
