@@ -36,7 +36,7 @@ https://github.com/deco3500-2019/Lightning-bolt/wiki/Interview-Summary-1
 
 ### Conclusion
 
-In this sprint, we have created a prototype and conducted a stand up to access our progress and future goals.  Our team is still unsure about how the application is going to turn out.  However, through discussion of the prototype and the stand-up, we have a better knowledge on what to try to achieve next with the application.  This includes finding the right users to test the prototype and asking critical questions.  We have also allocated the future tasks according to each team member's strengths. 
+In this sprint, we have created a prototype and conducted a stand up to assess our progress and future goals.  Our team is still unsure about how the application is going to turn out.  However, through discussion of the prototype and the stand-up, we have a better knowledge on what to try to achieve next for the next sprint.  This includes finding the right users to test the prototype and asking critical questions.  We have also allocated the future tasks according to each team member's strengths. 
 
 ### Future goals
 
