@@ -20,7 +20,11 @@ Article link:
 
 https://github.com/deco3500-2019/Lightning-bolt/wiki/Research-1
 
-* Creation of medium-fidelity prototype. Link to the processes and creation of prototype: ______ 
+* Creation of medium-fidelity prototype
+
+Link to the processes and creation of prototype: 
+
+https://github.com/deco3500-2019/Lightning-bolt/wiki/Prototype-1
 
 * Interviews 
 
