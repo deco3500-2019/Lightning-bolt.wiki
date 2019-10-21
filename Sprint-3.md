@@ -18,9 +18,9 @@ https://github.com/deco3500-2019/Lightning-bolt/wiki/User-testing-evaluation-sum
 
 *
 
-### Future goals
+### Future tasks/goals
 
-* Complete website
+* Complete final website
 * Complete prototype
 * Create poster for presentation
-* 
+* Discuss about presentation (Assign roles etc.) 
