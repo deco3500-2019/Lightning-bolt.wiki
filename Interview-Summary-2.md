@@ -1,5 +1,7 @@
 Target interviewees: People experience negative impact on social media causing depression
+
 Total number of interviewees: 12 people (3 ppl each)
+
 Output: Better understand the need of our target users
 
 ## Questions
