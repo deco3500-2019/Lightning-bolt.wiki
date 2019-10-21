@@ -12,8 +12,7 @@ https://github.com/deco3500-2019/Lightning-bolt/wiki/Evaluation-survey-results
 
 Link to user testing evaluation summary:
 
-____________ _ _ 
-
+https://github.com/deco3500-2019/Lightning-bolt/wiki/User-testing-evaluation-summary
 
 ### Conclusion
 
