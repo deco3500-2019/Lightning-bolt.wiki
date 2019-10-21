@@ -1,4 +1,34 @@
-## Article 1 
+## Research topic
+
+1. What is the solution helping people overcome depression
+* This study covers a number of methods for mitigating depression, with varying results (i.e. support groups, expressive writing, journal writing, bibliotherapy, and a brief cognitive-behavioural therapy program):
+
+Link to article:
+
+https://www.sciencedirect.com/science/article/pii/S0005796706001781
+
+* This study compares expressive writing and an internet support group; there were no significant differences in effect between them, but the internet support group ran afoul of a number of problems in later stages of the study:
+
+Link to article: 
+
+http://discovery.ucl.ac.uk/1493112/1/Dean%20%282016%29%20Direction%20to%20an%20internet%20support%20group.pdf
+
+2. Analyse each solution
+3. If writing diaries will help the patient (Pros and cons of writing diaries)
+* Study suggests high effectiveness for depression:
+
+Link to article:
+
+https://www-sciencedirect-com.ezproxy.library.uq.edu.au/science/article/pii/S0165032713004448
+
+* 1a. Also suggests that journal writing is effective, but 1) not as much as other interventions and b) only while the journal is maintained; it does not have permanent effects:
+4. How to motivate people to write diary
+* One paper found around motivation for general writing; approaches are centered around primary/middle school education though, so not useful in this context(most papers on writing motivation are centered around primary/middle school contexts)
+5. Identify useful resources
+6. Whether anonymous 
+
+Forum:
+1. People’s attitude towards writing diaries ## Article 1 
 
 ### Source: 
 
@@ -44,3 +74,5 @@ Methods include:
 * Cognitive organisation
 * Theory of social integration 
 * Reduces isolation/loneliness
+
+
