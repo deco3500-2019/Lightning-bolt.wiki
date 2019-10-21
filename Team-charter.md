@@ -1,4 +1,3 @@
-# Team Charter
 ## ⚡ - Depression
 **GitHub URL https://github.com/deco3500-2019/Lightning-bolt**  
 ## Team Members
