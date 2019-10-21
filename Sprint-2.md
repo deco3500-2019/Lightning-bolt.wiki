@@ -5,6 +5,12 @@
 
 ### Tasks done in sprint 2: 
 
+* Conducted further interviews
+
+Link to interview summary 2:
+
+https://github.com/deco3500-2019/Lightning-bolt/wiki/Interview-Summary-2
+
 * Creation of medium-fidelity prototype:
  
 Medium-fidelity prototype link:
