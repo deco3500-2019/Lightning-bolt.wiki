@@ -1,7 +1,8 @@
 ## Summary
 
-* 
-*
+* Better understanding of the problem space and looked into further improvements from previous prototype
+* Who the target users are and the number of users are feasible for testing 
+* Started looking into creating an improved prototype by researching and through user feedback
 
 ### Tasks done in sprint 2: 
 
