@@ -1,5 +1,3 @@
-## Benefits of long term mood tracking
-
 * Better awareness of moods
 * Helps manage lifestyle
 * Helps make informed health decisions
