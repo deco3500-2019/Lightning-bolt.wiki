@@ -34,5 +34,7 @@
 • [User Testing Evaluation](https://github.com/deco3500-2019/Lightning-bolt/wiki/User-testing-evaluation-summary)
 
 **Final Product**
+
 • Advertise 
+
 • Future implementation
