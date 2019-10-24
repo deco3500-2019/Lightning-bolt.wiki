@@ -3,6 +3,7 @@
 * Better understanding of the problem space and looked into further improvements from previous prototype
 * Who the target users are and the number of users are feasible for testing 
 * Started looking into creating an improved prototype by researching and through user feedback
+* Preparation for stand-up 
 
 ### Tasks done in sprint 2: 
 
@@ -36,12 +37,9 @@ https://github.com/deco3500-2019/Lightning-bolt/wiki/Benefits-of-long-term-mood-
 
 * Conduct stand-up
 
-
-
-
 ### Conclusion
 
-*
+* After the stand-up, we have a better grasp on what to include and how to deliver those features into the application.  
 
 ### Future goals
 
