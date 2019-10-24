@@ -1,4 +1,4 @@
-**Proposal **
+**Proposal**
 
 • [Proposal](https://github.com/deco3500-2019/Lightning-bolt/wiki/Proposal)
 
