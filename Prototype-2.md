@@ -1,28 +1,26 @@
-## Screenshots of prototype 2
-
-Prototype made on Adobe XD
+## Prototype made on Adobe XD
 
 https://xd.adobe.com/view/5a03f82a-add4-490e-6df3-ebac24cf56e5-2c32/screen/d253b653-95cf-4f41-9df5-858eb788af8a/Room/?fbclid=IwAR1eqKLuJxdpSqVEI_LlYes5UHD-Q577zF0Rq2hcgsb5cbenZnCbh__a_HM&fullscreen
 
-# Journal entry
+## Journal entry
 ![Imgur](https://imgur.com/07OiQVI.png)
 
-# Daily routine
+## Daily routine
 ![Imgur](https://imgur.com/rDwk9Mm.png)
 
-# General journal
+## General journal
 ![Imgur](https://imgur.com/Hnobz3w.png)
 
-# 15 days challenge
+## 15 days challenge
 ![Imgur](https://imgur.com/QtaVtOK.png)
 
-# Social media reflection
+## Social media reflection
 ![Imgur](https://imgur.com/T8ZBXBp.png)
 
-# Forum
+## Forum
 ![Imgur](https://imgur.com/fNPQr7v.png)
 
-# Mental health support group information
+## Mental health support group information
 ![Imgur](https://imgur.com/4t9IVcP.png)
 
 
