@@ -54,10 +54,19 @@ Based on the results from the question page, the system will generate the percen
 ![Imgur](https://imgur.com/vtgStNB.png)
 
 ### Calendar
+
+The calendar view can be presented by either the 
+
 ![Imgur](https://imgur.com/CM8H6Lt.png)
 
 ### Diary entry
+
+The steps that 
+
 ![Imgur](https://imgur.com/TNyM82V.png)
+
+### Requesting to message to online therapist
+![Imgur](https://imgur.com/K0s9GtO.png)
 
 ### Questions to test on depression
 
