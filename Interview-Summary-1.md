@@ -2,6 +2,9 @@
 
 In the interview section, we found it difficult to define and reach out to our ideal target audience, who are suffering from depression due to the negative impact on social media. As a result of that, we interviewed the proxy users who have the habit of using social media and may experience negative feelings of it. We also interviewed student councillors to receive feedback on our topic and ask for further suggestion on our solution.
 
+We've tested the users with the prototype 1 which includes our original idea of connecting clients and therapists.
+
+
 ## Interviews on proxy users
 
 _Target interviewees_: People experience negative impact on social media 
