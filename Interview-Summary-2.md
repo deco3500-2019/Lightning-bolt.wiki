@@ -1,5 +1,9 @@
 ## Interviews on student councillors at UQ
 
+We've interviewed with student councillors about the Prototype 1 which includes our original idea of connecting clients and therapists.
+
+
+
 ### People suffering from depression can easily get anxious and give up using the app
 * Avoid complicated layouts
 * Keep content simple (consider replacing words with icons)
@@ -21,4 +25,3 @@
 
 ### Anonymity can help reach out
 * Consider adding an anonymous chat (with other users or a therapist/consultant) where users can share emotions without worries
-
