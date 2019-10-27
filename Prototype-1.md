@@ -12,6 +12,7 @@ The page is the therapist details including previous experiences.
 
 ### Send request to therapist
 The users can sent request message to therapists after browsing their details.
+
 ![Imgur](https://imgur.com/0uPh5VD.png)
 
 ### Message
@@ -33,6 +34,7 @@ The page is for users to insert their diary title and content.
 
 ### Diary page 
 The page stores users' previous journal entries.
+
 ![Imgur](https://imgur.com/VejCGDr.png)
 
 ### Diary with therapists suggestions
