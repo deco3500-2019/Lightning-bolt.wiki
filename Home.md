@@ -4,8 +4,11 @@
 <img src="https://scontent.fcbr1-1.fna.fbcdn.net/v/t1.15752-9/s2048x2048/74209193_2544021089159949_2372865338212614144_n.png?_nc_cat=109&_nc_oc=AQkPYdjKP2-StgBZzNh2LnyRNkoGQcGqwHrEdseJx_UKchTK7wFTTtswkCWHpNQlU_I&_nc_ht=scontent.fcbr1-1.fna&oh=85b7e1d3add47448bb73b062dc6fa125&oe=5E647704" alt="Poster" width="50%">  
 
 ### Prototype
-https://lighting-bolt.uqcloud.net
-Insert deployment instructions here.
+https://lighting-bolt.uqcloud.net  
+#### Use  
+https://github.com/deco3500-2019/Lightning-bolt/wiki/Prototype-3  
+#### Deployment  
+_Insert deployment instructions here._  
 
 ### Summary
 The problem space we decided to tackle was depression - a widespread and debilitating condition, with 15% of Australians expected to experience it in their lifetimes. Given the role of mental illness in suicide and the fact that - as recently as 2017 - suicide has counted for a third of all teenage deaths, it represents a serious problem in the modern world.
