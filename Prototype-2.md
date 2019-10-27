@@ -5,7 +5,7 @@ https://xd.adobe.com/view/5a03f82a-add4-490e-6df3-ebac24cf56e5-2c32/screen/d253b
 ## Iteration 
 
 After evaluating the research and the interview results, our team decided to go with the second design method mentioned in the [Interview result](https://github.com/deco3500-2019/Lightning-bolt/wiki/Interview-Summary-1).
-Thus, we includes several core function in our prototype and planned to test on our proxy users.
+Thus, we included several core functions in our prototype and planned to test on our proxy users.
 
 ## Share diaries
 
