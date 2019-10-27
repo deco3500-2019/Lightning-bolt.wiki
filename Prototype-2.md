@@ -38,6 +38,8 @@ In order to motivate the users to make a journal entry on a daily basis, the app
 
 ### Social media reflection
 
+The users can comment on social media posts and record their mood about the post. 
+
 ![Imgur](https://imgur.com/5xZTriY.png)
 
 ## Forum
