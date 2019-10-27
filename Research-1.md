@@ -45,8 +45,7 @@ The methods can be used to possibly detect people with depression on social medi
 
 Dimensionality reduction, text polarity, genetic algorithms
 
-## 
-* Online self‐help tools for the relatives of persons with depression – a feasibility study
+## Online self‐help tools for the relatives of persons with depression – a feasibility study
 
 Link: https://onlinelibrary-wiley.com.ezproxy.library.uq.edu.au/doi/abs/10.1111/j.1471-6712.2011.00905.x
 
