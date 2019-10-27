@@ -61,7 +61,7 @@ Based on the results from the question page, the system will generate the percen
 
 ### Questions to test on depression
 
-![Imgur](https://imgur.com/a/hP7Y9ln.png)
+![Imgur](https://imgur.com/uDX8J0v.png)
 
 ### Requesting to message to online therapist
 ![Imgur](https://imgur.com/5SowuPp.png)
