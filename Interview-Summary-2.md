@@ -1,8 +1,11 @@
 ## Interviews on student councillors at UQ
 
-We've interviewed with student councillors about the Prototype 1 which includes our original idea of connecting clients and therapists.
+We've interviewed with student councillors about the [Prototype 1](https://github.com/deco3500-2019/Lightning-bolt/wiki/Interview-Summary-1/_edit) which includes our original idea of connecting clients and therapists.
 
 
+_Target interviewees_: student councillors at UQ
+_Total numbers of interviewees_: 5 people
+_Output_ : Gain insights from the councillors view and get to know the needs of our ideal target group better
 
 ### People suffering from depression can easily get anxious and give up using the app
 * Avoid complicated layouts
