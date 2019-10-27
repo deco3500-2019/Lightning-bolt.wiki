@@ -1,22 +1,31 @@
 # Team members
 
 ****Raymond Kiss****
+
 • Bachelor of Engineering (Software)
+
 • Proof reading document
 
 ****Naoya Yamamoto****
+
 • Bachelor of Information Technology (Enterprise Information Systems)
+
 • Organise meetings
 
 ****Sheryl Shen****
+
 • Bachelor of Information Technology (Software Information Systems & UX Design)
+
 • Ensure team members are on schedule 
 
 ****Shawn Xue****
+
 • Bachelor of Information Technology (UX Design)
+
 • Website development
 
 # Work allocation
+
 This is the break down work of the project, and the task distribution among team members.
 
 ## Sprint 1
