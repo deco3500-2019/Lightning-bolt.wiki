@@ -17,6 +17,9 @@ Our solution takes the form of a mobile app, which centers around a journal, all
 ### Process  
 - did research
 - originally started with system to connect users and therapists  
+- prototype 1; user testing 1
 - evolved into a more user-focused system over time, since therapists are not free and in short supply  
+- prototype 2; user testing 2
 - final design doesn't have therapist connection at all; if it's encountered by therapists, it's as a diagnostic tool
+- prototype 3; user testing 3;
 
