@@ -9,13 +9,13 @@ The page is the guide on how each page interact with each other. The product was
 
 • The users will be able to see the journals listed by days and browse the content
 
-![Imgur](https://imgur.com/jLHBslL.png)
+![Imgur](https://imgur.com/vgsfm8P.png)
 
 ## Profile
 
 There is profile page, which stores users basic information and a graph that keep track of the users mood of previous 7 days.
 
-![Imgur](https://imgur.com/2zd454e.png)
+![Imgur](https://imgur.com/CQPMi5R.png)
 
 ## Social Media reflection
 
