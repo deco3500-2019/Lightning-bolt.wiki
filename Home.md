@@ -15,15 +15,15 @@ We chose to focus on social media as our vector of approach; 72% of Australians 
 Our solution takes the form of a mobile app, which centers around a journal, allowing users to let their feelings out by expressing their thoughts and daily moods. It's suited mainly for users at risk of developing depression from social media; a cost-effective intervention for users who are not quite sure whether they need professional help or not. In the event that the user _does_ end up needing professional help, the solution will facilitate communication between users and therapists.
 
 ### Process  
-#### Ideation  
-...?  
-
 #### Low Fidelity Prototype
 The initial prototype centered around connecting users and therapists; users would be able to take a diagnostic test, and then be referred to professional help directly. The system would then facilitate communication directly, over the internet. Journal entries could be shared with therapists by the users, assisting the therapist in their work.
 <img src="https://camo.githubusercontent.com/1ca3a40aa7e7cf6d2669c2d344ccb8ad25420422/68747470733a2f2f696d6775722e636f6d2f4b30733947744f2e706e67" width="50%">  
  
 #### Medium-Fidelity Prototype  
-- evolved into a more user-focused system over time, since therapists are not free and in short supply  
+A series of interviews was conducted to evaluate the low-fidelity prototype; the subjects were proxy users, as actual therapists and depression patients could not be found (or accessed). From the results, two potential development routes were devised:  
+1. Create a tool in cooperation with clinics, for facilitating communication between therapists and patients.  
+2. Create a tool for users, designed to assist self-adjustment with minimal input from therapists.  
+The second was selected, and expanded with a number of suggestions made by interviewees; challenges to improve user retention, multiple diary entry types, ability to share journal entries with other users, and an anonymous forum for users to share their experiences with others.  
 <img src="https://camo.githubusercontent.com/03749b1c30f9a8ba5da1af57b2fc3bb919f71ffa/68747470733a2f2f696d6775722e636f6d2f54385a425842702e706e67" width="50%">
 
 #### High-Fidelity Prototype  
