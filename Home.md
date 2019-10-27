@@ -14,7 +14,9 @@ We chose to focus on social media as our vector of approach; 72% of Australians 
 
 Our solution takes the form of a mobile app, which centers around a journal, allowing users to let their feelings out by expressing their thoughts and daily moods. It's suited mainly for users at risk of developing depression from social media; a cost-effective intervention for users who are not quite sure whether they need professional help or not. In the event that the user _does_ end up needing professional help, the solution will facilitate communication between users and therapists.
 
-### Process
-
-### Future Work
+### Process  
+- did research
+- originally started with system to connect users and therapists  
+- evolved into a more user-focused system over time, since therapists are not free and in short supply  
+- final design doesn't have therapist connection at all; if it's encountered by therapists, it's as a diagnostic tool
 
