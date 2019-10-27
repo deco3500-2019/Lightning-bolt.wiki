@@ -53,3 +53,6 @@ Based on the results from the question page, the system will generate the percen
 
 ![Imgur](https://imgur.com/vtgStNB.png)
 
+![Imgur](https://imgur.com/CM8H6Lt.png)
+![Imgur](https://imgur.com/TNyM82V.png)
+![Imgur](https://imgur.com/K0s9GtO.png)
