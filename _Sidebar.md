@@ -21,11 +21,10 @@
  • [User testing plan](https://github.com/deco3500-2019/Lightning-bolt/wiki/User-testing-plan)  
  • [Research #2](https://github.com/deco3500-2019/Lightning-bolt/wiki/Benefits-of-long-term-mood-tracking)  
 
-**Sprint 3**  
- •  [Sprint 3 Overview](https://github.com/deco3500-2019/Lightning-bolt/wiki/Sprint-3)  
+**Sprint 3 and Final Product**  
+ • [Sprint 3 Overview](https://github.com/deco3500-2019/Lightning-bolt/wiki/Sprint-3)  
  • [User Testing Evaluation](https://github.com/deco3500-2019/Lightning-bolt/wiki/User-testing-evaluation-summary)  
 
-**Final Product**  
- • [Prototype](https://github.com/deco3500-2019/Lightning-bolt/wiki/Showcase)  
+ • [Prototype #3](https://github.com/deco3500-2019/Lightning-bolt/wiki/Prototype-3)  
  • [Promotional Material](https://github.com/deco3500-2019/Lightning-bolt/wiki/Promotional-material)  
  • [Future Work](https://github.com/deco3500-2019/Lightning-bolt/wiki/Future-work)  
