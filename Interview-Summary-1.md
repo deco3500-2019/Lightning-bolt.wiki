@@ -45,14 +45,14 @@ _Introducing our original solution_:
 ### Interview feedback
 
 #### Participant 1
-Participant 1 use social media frequently and is sensitive about the post 
-
+Participant 1 use social media frequently and is sensitive about the post, it is possible that Participant 1 give out advice for other sensitive people.
 
 Participant 1 use social media approx. 3 hours a day, mainly on instagram for browsing friends stories and Facebook to watch short videos.
 
 The reason Participant 1 use social media is to 
 1. Keep up with the world and mainly peer influence 
 2. Looking for inspiration of life 
+
 • The yoga teacher is the role model since she share her life from struggling to positive influencing and this inspire Participant 1 to learn to be a better self
 
 Participant 1 feel mainly negative of using social media, since its easy to compare with people's filtered life and compare with friends or strangers. Sometimes feeling inferiority when seeing your friends hanging out.
@@ -165,11 +165,12 @@ Suggestions towards the app:
 Further suggestions: 
 1. Can visit Pinterest to look for inspiration of the design of the app
 
-## Evaluation on Interviews on proxy users
 
+## Evaluation on Interviews on proxy users
+We received many useful feedback on the 5 interviews, which it is highly possible to apply some concepts in our future product.
 
 We have two design methods after the interviews: 
-1. Mainly cooperate with clinic 
-2. Diary-based app that offers people a platform to express themselves, however, it is not necessary 
+1. Mainly cooperate with clinic and provide an app that connect the therapists and users, however the users in this case will be people who suffered from depression or severe mental illness.
+2. Diary-based app that offers people a platform to express themselves, and the target users would more likely to be our proxy users, who is more likely to self adjust from the negative influence.
 
 ## Interviews on student councillors
