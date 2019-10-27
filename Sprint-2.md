@@ -7,35 +7,21 @@
 
 ### Tasks done in sprint 2: 
 
-* Conducted further interviews
+* Conducted further interviews  
+[Interview Summary 2]( https://github.com/deco3500-2019/Lightning-bolt/wiki/Interview-Summary-2)  
 
-Link to interview summary 2:
+* Creation of medium-fidelity prototype:  
+[Medium-fidelity Prototype](https://xd.adobe.com/view/5a03f82a-add4-490e-6df3-ebac24cf56e5-2c32/screen/ed000e5d-3169-459b-a32b-ea817dcdfd6a/Diary-page-3?fbclid=IwAR1eqKLuJxdpSqVEI_LlYes5UHD-Q577zF0Rq2hcgsb5cbenZnCbh__a_HM&fullscreen)  
 
-https://github.com/deco3500-2019/Lightning-bolt/wiki/Interview-Summary-2
+[Screenshots](https://github.com/deco3500-2019/Lightning-bolt/wiki/Prototype-2)
 
-* Creation of medium-fidelity prototype:
- 
-Medium-fidelity interactive prototype link:
+* Creation of user testing plan  
+[User Testing Plan](https://github.com/deco3500-2019/Lightning-bolt/wiki/User-testing-plan)
 
-https://xd.adobe.com/view/5a03f82a-add4-490e-6df3-ebac24cf56e5-2c32/screen/ed000e5d-3169-459b-a32b-ea817dcdfd6a/Diary-page-3?fbclid=IwAR1eqKLuJxdpSqVEI_LlYes5UHD-Q577zF0Rq2hcgsb5cbenZnCbh__a_HM&fullscreen
+* Research on mood tracking  
+[Research Articles](https://github.com/deco3500-2019/Lightning-bolt/wiki/Benefits-of-long-term-mood-tracking)  
 
-Interactive prototype screenshots link:
-
-https://github.com/deco3500-2019/Lightning-bolt/wiki/Prototype-2
-
-* Creation of user testing plan
-
-Link to user testing plan:
-
-https://github.com/deco3500-2019/Lightning-bolt/wiki/User-testing-plan
-
-* Research on mood tracking
-
-Link to research articles: 
-
-https://github.com/deco3500-2019/Lightning-bolt/wiki/Benefits-of-long-term-mood-tracking
-
-* Conduct stand-up
+* Conduct stand-up  
 
 ### Conclusion
 
@@ -43,7 +29,6 @@ https://github.com/deco3500-2019/Lightning-bolt/wiki/Benefits-of-long-term-mood-
 
 ### Future goals
 
-* Test users using evaluation survey and gain at least 9 user feedbacks
+* Test users using evaluation survey and gain feedback from at least 9 users
 * Use the feedback to design a better prototype
 * Create website
-* 
