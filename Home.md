@@ -16,10 +16,17 @@ Our solution takes the form of a mobile app, which centers around a journal, all
 
 ### Process  
 - did research
+#### Low Fidelity Prototype
 - originally started with system to connect users and therapists  
-- prototype 1; user testing 1
+<img src="https://camo.githubusercontent.com/1ca3a40aa7e7cf6d2669c2d344ccb8ad25420422/68747470733a2f2f696d6775722e636f6d2f4b30733947744f2e706e67" width="50%">  
+ 
+#### Medium-Fidelity Prototype  
 - evolved into a more user-focused system over time, since therapists are not free and in short supply  
-- prototype 2; user testing 2
+<img src="https://camo.githubusercontent.com/03749b1c30f9a8ba5da1af57b2fc3bb919f71ffa/68747470733a2f2f696d6775722e636f6d2f54385a425842702e706e67" width="50%">
+
+#### High-Fidelity Prototype  
 - final design doesn't have therapist connection at all; if it's encountered by therapists, it's as a diagnostic tool
-- prototype 3; user testing 3;
-- future work
+<img src="https://camo.githubusercontent.com/8341c0183dbee4bcac82096ceaf8457018fd4fe1/68747470733a2f2f696d6775722e636f6d2f6a4c4842736c4c2e706e67" width="50%">  
+
+#### Future Work
+Further development of the application will feature a GPS system where users can view support groups in their nearby area, and a way to share journal entries to close friends and groups - by expressing their thoughts and feelings to each other, this will help to make them feel more comfortable with expressing themselves in public, leading to improved self-esteem. 
