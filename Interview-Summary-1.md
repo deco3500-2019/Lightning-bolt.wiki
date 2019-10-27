@@ -94,7 +94,7 @@ The app might be helpful about connecting to therapists. May use the part of con
 Suggestions towards the app: 
 1. Include help line in the app and connect with Brisbane Royal hospital. 
 2. If the therapists are students, there might have some concerns about giving unqualified suggestions. Participant 2 cannot accept the therapists as students. 
-3. The therapists have to sign privacy contract to protest the users' rights.
+3. The therapists have to sign privacy contract to protect the users' rights.
 4. Diaries may be useful for people who are blue and may not be useful for people who have mental illness.
 5. Diverse Editing function and different colour background / diary format / font style, paper texture may motivate people of using the app (instagram-video, story, post / Wechat - text, photo)
 
@@ -169,8 +169,21 @@ Further suggestions:
 ## Evaluation on Interviews on proxy users
 We received many useful feedback on the 5 interviews, which it is highly possible to apply some concepts in our future product.
 
+• General potential concepts includes: 
+1. Anonymous platform where people can either share their experiences and browse build-in stories
+2. Diverse Editing function (text, images, emoji, stickers)
+3. Different colour background, diary format, font style and paper texture
+4. Set timing and notification
+5. Create a section of 'Find a Stranger to talk' which involved in the unprofessional psychology students
+6. Different icon represent different emotions 
+7. Document the change of emotion of the day
+
 We have two design methods after the interviews: 
 1. Mainly cooperate with clinic and provide an app that connect the therapists and users, however the users in this case will be people who suffered from depression or severe mental illness.
-2. Diary-based app that offers people a platform to express themselves, and the target users would more likely to be our proxy users, who is more likely to self adjust from the negative influence.
 
-## Interviews on student councillors
+Potential Concepts for clinic idea:
+
+• Include help line in the app and connect with Brisbane Royal hospital. 
+• The therapists sign the privacy contract to protect the users' rights.
+
+2. Diary-based app that offers people a platform to express themselves, and the target users would more likely to be our proxy users, who is more likely to self adjust from the negative influence.
