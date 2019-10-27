@@ -32,3 +32,6 @@ The initial prototype centered around connecting users and therapists; users wou
 
 #### Future Work
 Further development of the application will feature a GPS system where users can view support groups in their nearby area, and a way to share journal entries to close friends and groups - by expressing their thoughts and feelings to each other, this will help to make them feel more comfortable with expressing themselves in public, leading to improved self-esteem. 
+
+
+#### Work allocation
