@@ -2,7 +2,7 @@
 
 ### What is the problem space and how did you address it?
 
-* Finding the correct users for testing.  Figured that it was difficult to find depressed people and how to identify them if they were.  Concluded to only test people who use social media
+* Finding the correct users for testing.  Found that it was difficult to find depressed people and how to identify them if they were.  Concluded to only test people who use social media
 
 * How this application is going to collaborate with mental therapists to treat users.  Research on the potential effectiveness of this application was done to figure out on pursuing this concept or not
 
@@ -10,27 +10,18 @@
 					 								
 ## Process
 
-* Decided to make a prototype to grasp an idea of how the application is going to look like.  This was done by drawing out the interface on paper and designing a prototype on adobe xd.
+* Decided to make a prototype to grasp an idea of how the application is going to look like.  This was done by drawing out the interface on paper and designing a prototype on Adobe XD.
 
-### Tasks done in sprint 1: 
+### Tasks performed: 
 
-* Research - Articles that support the effectiveness of online therapists
+* Research - Articles that support the effectiveness of online therapists  
+[Research Articles](https://github.com/deco3500-2019/Lightning-bolt/wiki/Research-1)  
 
-Article link: 
+* Creation of medium-fidelity prototype  
+[Screenshots](https://github.com/deco3500-2019/Lightning-bolt/wiki/Prototype-1)  
 
-https://github.com/deco3500-2019/Lightning-bolt/wiki/Research-1
-
-* Creation of medium-fidelity prototype
-
-Link to the processes and creation of prototype: 
-
-https://github.com/deco3500-2019/Lightning-bolt/wiki/Prototype-1
-
-* Interviews 
-
-Link to interview summary:
-
-https://github.com/deco3500-2019/Lightning-bolt/wiki/Interview-Summary-1
+* Interviews  
+[Interview Summary 1](https://github.com/deco3500-2019/Lightning-bolt/wiki/Interview-Summary-1)  
 
 * Stand-up
 
