@@ -28,3 +28,4 @@
  • [Prototype #3](https://github.com/deco3500-2019/Lightning-bolt/wiki/Prototype-3)  
  • [Promotional Material](https://github.com/deco3500-2019/Lightning-bolt/wiki/Promotional-material)  
  • [Future Work](https://github.com/deco3500-2019/Lightning-bolt/wiki/Future-work)  
+ • [Work Allocation](https://github.com/deco3500-2019/Lightning-bolt/wiki/Work-allocation)  
