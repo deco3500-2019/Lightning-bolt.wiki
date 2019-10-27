@@ -5,7 +5,7 @@
 * Started looking into creating an improved prototype by researching and through user feedback
 * Preparation for stand-up 
 
-### Tasks done in sprint 2: 
+### Tasks performed  
 
 * Conducted further interviews  
 [Interview Summary 2]( https://github.com/deco3500-2019/Lightning-bolt/wiki/Interview-Summary-2)  
