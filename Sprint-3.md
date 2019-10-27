@@ -1,6 +1,6 @@
 ## Summary
 
-### Tasks done in sprint 3: 
+### Tasks performed  
 
 * Received user feedback from testing and completed user testing summary  
 [User Testing Results]( https://github.com/deco3500-2019/Lightning-bolt/wiki/Evaluation-survey-and-results)  
