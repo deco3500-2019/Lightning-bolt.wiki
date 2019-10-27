@@ -30,7 +30,7 @@ The second was selected, and expanded with a number of suggestions made by inter
 <img src="https://camo.githubusercontent.com/03749b1c30f9a8ba5da1af57b2fc3bb919f71ffa/68747470733a2f2f696d6775722e636f6d2f54385a425842702e706e67" width="50%">
 
 #### High-Fidelity Prototype  
-- final design doesn't have therapist connection at all; if it's encountered by therapists, it's as a diagnostic tool
+From the second round of user testing, the high-fidelity prototype incorporated a 'mood over time' graph, and some changes to the arrangement of the site. The forum was not implemented due to time constraints, but all other features were implemented.  
 <img src="https://camo.githubusercontent.com/8341c0183dbee4bcac82096ceaf8457018fd4fe1/68747470733a2f2f696d6775722e636f6d2f6a4c4842736c4c2e706e67" width="50%">  
 
 #### Future Work
