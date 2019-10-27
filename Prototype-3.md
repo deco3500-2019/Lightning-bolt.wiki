@@ -1,4 +1,3 @@
-# Prototype 3 
 
 The page is the guide on how each page interact with each other. The product was fully operating and connected to the database, when the user entered new journal, the data will be stored into database and a new page will be created to present the new journal.
 
