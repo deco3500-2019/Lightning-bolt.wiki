@@ -31,7 +31,6 @@ The second was selected, and expanded with a number of suggestions made by inter
 <img src="https://camo.githubusercontent.com/8341c0183dbee4bcac82096ceaf8457018fd4fe1/68747470733a2f2f696d6775722e636f6d2f6a4c4842736c4c2e706e67" width="50%">  
 
 #### Future Work
-Further development of the application will feature a GPS system where users can view support groups in their nearby area, and a way to share journal entries to close friends and groups - by expressing their thoughts and feelings to each other, this will help to make them feel more comfortable with expressing themselves in public, leading to improved self-esteem. 
+Further development of the application will feature a way to share journal entries to close friends and groups - by expressing their thoughts and feelings to each other, this will help to make them feel more comfortable with expressing themselves in public, leading to improved self-esteem. Additionally, the support service pages will be extended with a GPS system, to locate nearby facilities.
 
-
-#### Work allocation
+A feature which was suggested in the interviews, but never implemented, was theme options. Currently, the solution is quite sterile-looking, which isn't conducive to keeping users calm - adding more tasteful theming and allowing users to have some control over it would assist with this.
