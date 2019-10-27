@@ -22,13 +22,17 @@ There are several types of journal framework that the users can choose from, inc
 
 ![Imgur](https://imgur.com/YGST9CO.png)
 
+
 ### General journal
+
 ![Imgur](https://imgur.com/BYE4s0x.png)
 
 ### 15 days challenge
+
 ![Imgur](https://imgur.com/NdmQyqh.png)
 
 ### Social media reflection
+
 ![Imgur](https://imgur.com/5xZTriY.png)
 
 ## Forum
