@@ -27,5 +27,5 @@
 
 **Final Product**  
  • [Prototype](https://github.com/deco3500-2019/Lightning-bolt/wiki/Showcase)  
- • Promotional Material  
- • Future Work  
+ • [Promotional Material](https://github.com/deco3500-2019/Lightning-bolt/wiki/Promotional-material)  
+ • [Future Work](https://github.com/deco3500-2019/Lightning-bolt/wiki/Future-work)  
