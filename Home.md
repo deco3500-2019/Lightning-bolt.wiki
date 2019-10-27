@@ -20,6 +20,7 @@ Our solution takes the form of a mobile app, which centers around a journal, all
 ### Process  
 #### Low Fidelity Prototype
 The initial prototype centered around connecting users and therapists; users would be able to take a diagnostic test, and then be referred to professional help directly. The system would then facilitate communication directly, over the internet. Journal entries could be shared with therapists by the users, assisting the therapist in their work.
+
 <img src="https://camo.githubusercontent.com/1ca3a40aa7e7cf6d2669c2d344ccb8ad25420422/68747470733a2f2f696d6775722e636f6d2f4b30733947744f2e706e67" width="50%">  
  
 #### Medium-Fidelity Prototype  
