@@ -20,14 +20,19 @@ There are several types of journal framework that the users can choose from, inc
 
 ### Daily routine
 
+Daily routine is a page where users can write down their daily habits to improve their life.  Users can also record their mood and change the settings such as background colour, image, theme, paper texture etc. 
+
 ![Imgur](https://imgur.com/YGST9CO.png)
 
-
 ### General journal
+
+General journal is a page where users can view/read journal entries.
 
 ![Imgur](https://imgur.com/BYE4s0x.png)
 
 ### 15 days challenge
+
+In order to motivate the users to make a journal entry on a daily basis, the application will contain a 15 days challenge, where users are challenged to write at least one journal entry per day for 15 days in a row.  If the user manages to achieve this challenge, they will be rewarded a gift voucher.    
 
 ![Imgur](https://imgur.com/NdmQyqh.png)
 
