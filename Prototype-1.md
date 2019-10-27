@@ -59,5 +59,9 @@ Based on the results from the question page, the system will generate the percen
 ### Diary entry
 ![Imgur](https://imgur.com/TNyM82V.png)
 
+### Questions to test on depression
+
+![Imgur](https://imgur.com/a/hP7Y9ln.png)
+
 ### Requesting to message to online therapist
-![Imgur](https://imgur.com/K0s9GtO.png)
+![Imgur](https://imgur.com/5SowuPp.png)
