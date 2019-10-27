@@ -55,5 +55,3 @@ The users can browse the support society nearby the users. The page provide user
 
 
 
-
-
