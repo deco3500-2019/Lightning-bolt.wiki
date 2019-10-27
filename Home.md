@@ -22,4 +22,4 @@ Our solution takes the form of a mobile app, which centers around a journal, all
 - prototype 2; user testing 2
 - final design doesn't have therapist connection at all; if it's encountered by therapists, it's as a diagnostic tool
 - prototype 3; user testing 3;
-
+- future work
