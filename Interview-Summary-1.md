@@ -186,7 +186,8 @@ We have two design methods after the interviews:
 
 Potential Concepts for clinic idea:
 
-• Include help line in the app and connect with Brisbane Royal hospital. 
+• Include help line in the app and connect with Brisbane Royal hospital.
+ 
 • The therapists sign the privacy contract to protect the users' rights.
 
 2. Diary-based app that offers people a platform to express themselves, and the target users would more likely to be our proxy users, who is more likely to self adjust from the negative influence.
