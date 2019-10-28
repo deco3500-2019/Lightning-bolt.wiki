@@ -2,12 +2,7 @@
 
 ![Imgur](https://imgur.com/0plKW4G.png)  
 
-### Personas  
-#### 1  
-A teenager. Feeling a bit isolated, feeling a bit down, needing somewhere to vent but with no-one to turn to.  
-
-
-### Use Case scenario
+### Use Case Scenarios
 
 #### Case 1  
 
