@@ -20,11 +20,15 @@ Link: https://www-sciencedirect-com.ezproxy.library.uq.edu.au/science/article/pi
 
 The study suggests that journal writing is effective, but not as much as other interventions and only while the journal is maintained; it does not have permanent effects
 
-## Motivate people to write diary
+## Sharing Positive Experiences Boosts Resilient Thinking: Everyday Benefits of Social Connection and Positive Emotion in a Community Sample
 
-* Paper link??
-One paper found around motivation for general writing; approaches are centered around primary/middle school education though, so not useful in this context(most papers on writing motivation are centered around primary/middle school contexts)
+Link: https://onlinelibrary-wiley-com.ezproxy.library.uq.edu.au/doi/full/10.1002/ajcp.12279
 
+This article shows the study of how effective it is in sharing positive emotions to each other in the community can help alleviate depression.  The sharing of these positive emotions were done by participants completing diaries with positive events and sharing those diaries to each other. 
+
+This study has shown that participants reported more resilient cognitions on days they experienced more positive experiences.  Individuals reporting more positive experiences trended toward a more resilient mindset; PA accounted for this relationship. Shared enjoyment mediated the relationship between interpersonal events and PA. These findings suggest PA is integral to having a resilient mindset, and shared enjoyment is a potential mechanism that may influence PA. Level‐2 PRV for shared enjoyment, PA, and RC was 22%, 21%, and 55%, respectively. RC were associated with less depression and anxiety; and greater well‐being, vitality, and physical functioning at follow‐up.
+
+Due to this outcome, it can be proven to support the decision of implementing a feature to our application where users are able to write a diary, and be able to share to other users.  
 
 ## People’s attitude towards writing diaries  
 
@@ -91,15 +95,4 @@ Participants completing RD had significantly lower depression scores than contro
 ### Conclusion
 
 These findings suggest that a resource‐oriented positive writing intervention has potential for stabilizing mental health after psychiatric discharge and could therefore present an economical alternative or addition to established aftercare programs.
-
-
-## Sharing Positive Experiences Boosts Resilient Thinking: Everyday Benefits of Social Connection and Positive Emotion in a Community Sample
-
-Link: https://onlinelibrary-wiley-com.ezproxy.library.uq.edu.au/doi/full/10.1002/ajcp.12279
-
-This article shows the study of how effective it is in sharing positive emotions to each other in the community can help alleviate depression.  The sharing of these positive emotions were done by participants completing diaries with positive events and sharing those diaries to each other. 
-
-This study has shown that participants reported more resilient cognitions on days they experienced more positive experiences.  Individuals reporting more positive experiences trended toward a more resilient mindset; PA accounted for this relationship. Shared enjoyment mediated the relationship between interpersonal events and PA. These findings suggest PA is integral to having a resilient mindset, and shared enjoyment is a potential mechanism that may influence PA. Level‐2 PRV for shared enjoyment, PA, and RC was 22%, 21%, and 55%, respectively. RC were associated with less depression and anxiety; and greater well‐being, vitality, and physical functioning at follow‐up.
-
-Due to this outcome, it can be proven to support the decision of implementing a feature to our application where users are able to write a diary, and be able to share to other users.  
 
