@@ -1,11 +1,7 @@
 **Overview**  
-• [Overview](https://github.com/deco3500-2019/Lightning-bolt/wiki)
-
-**Team Charter**  
-• [Team Charter](https://github.com/deco3500-2019/Lightning-bolt/wiki/Team-charter)
-
-**Proposal**  
- • [Proposal](https://github.com/deco3500-2019/Lightning-bolt/wiki/Proposal)
+[Team Charter](https://github.com/deco3500-2019/Lightning-bolt/wiki/Team-charter)
+[Proposal](https://github.com/deco3500-2019/Lightning-bolt/wiki/Proposal)
+[Design Process Overview](https://github.com/deco3500-2019/Lightning-bolt/wiki/Home)
 
 
 **Sprint 1**  
