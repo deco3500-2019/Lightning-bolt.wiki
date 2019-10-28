@@ -2,7 +2,7 @@
 [Team Charter](https://github.com/deco3500-2019/Lightning-bolt/wiki/Team-charter)  
 [Proposal](https://github.com/deco3500-2019/Lightning-bolt/wiki/Proposal)  
 [Design Process Overview](https://github.com/deco3500-2019/Lightning-bolt/wiki/Home)  
-
+[Use Case Diagram/Scenarios](https://github.com/deco3500-2019/Lightning-bolt/wiki/Use-Case-Diagram-and-Scenarios)  
 
 **Sprint 1**  
  • [Sprint 1 Overview](https://github.com/deco3500-2019/Lightning-bolt/wiki/Sprint-1)  
@@ -18,10 +18,10 @@
  • [Research #2](https://github.com/deco3500-2019/Lightning-bolt/wiki/Benefits-of-long-term-mood-tracking)  
  • [Use case & persona](https://github.com/deco3500-2019/Lightning-bolt/wiki/Showcase-feedback/_edit)
 
-**Sprint 3 and Final Product**  
+**Sprint 3 and Showcase**  
  • [Sprint 3 Overview](https://github.com/deco3500-2019/Lightning-bolt/wiki/Sprint-3)  
  • [User Testing Evaluation](https://github.com/deco3500-2019/Lightning-bolt/wiki/User-testing-evaluation-summary)  
  • [Prototype #3](https://github.com/deco3500-2019/Lightning-bolt/wiki/Prototype-3)  
- • [Showcase material](https://github.com/deco3500-2019/Lightning-bolt/wiki/Promotional-material)     
- • [Showcase feedback](https://github.com/deco3500-2019/Lightning-bolt/wiki/Showcase-feedback)   
+ • [Showcase Material](https://github.com/deco3500-2019/Lightning-bolt/wiki/Promotional-material)     
+ • [Showcase Feedback](https://github.com/deco3500-2019/Lightning-bolt/wiki/Showcase-feedback)   
  • [Work Allocation](https://github.com/deco3500-2019/Lightning-bolt/wiki/Team-members-&-Work-allocation)   
