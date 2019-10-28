@@ -9,6 +9,8 @@ The page is the guide on how each page interact with each other. The product was
 
 • The users will be able to see the journals listed by days and browse the content
 
+• If there are multi entries on the day, the app will show all the entries after the user clicks on the specific date.
+
 ![Imgur](https://imgur.com/vgsfm8P.png)
 
 ## Profile
