@@ -26,6 +26,6 @@
  • [User Testing Evaluation](https://github.com/deco3500-2019/Lightning-bolt/wiki/User-testing-evaluation-summary)  
  • [Prototype #3](https://github.com/deco3500-2019/Lightning-bolt/wiki/Prototype-3)  
  • [Showcase material](https://github.com/deco3500-2019/Lightning-bolt/wiki/Promotional-material) 
- • [Showcase feedback](https://github.com/deco3500-2019/Lightning-bolt/wiki/Showcase-feedback)
- • [Future Work](https://github.com/deco3500-2019/Lightning-bolt/wiki/Future-work)  
+ • [Showcase feedback](https://github.com/deco3500-2019/Lightning-bolt/wiki/Showcase-feedback)   
+ • [Future Work](https://github.com/deco3500-2019/Lightning-bolt/wiki/Future-work) 
  • [Work Allocation](https://github.com/deco3500-2019/Lightning-bolt/wiki/Work-allocation)  
