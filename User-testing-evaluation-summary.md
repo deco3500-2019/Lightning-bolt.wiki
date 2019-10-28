@@ -67,7 +67,9 @@ Overall, over half of the participants stated that they will use the app frequen
 4. Add ‘Add icon’ to forum
 5. Add back to each framework
 
-
+![Imgur](https://imgur.com/0aHrsKH.png) 
+![Imgur](https://imgur.com/PzHKoDk.png) 
+![Imgur](https://imgur.com/Pq3D1G5.png) 
 
 
 ## Evaluation for the first user testing 
