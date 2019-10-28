@@ -5,7 +5,7 @@
 
 **Sprint 1**  
  • [Sprint 1 Overview](https://github.com/deco3500-2019/Lightning-bolt/wiki/Sprint-1)  
- • [Literature Research](https://github.com/deco3500-2019/Lightning-bolt/wiki/Research-1)  
+ • [Literature Research](https://github.com/deco3500-2019/Lightning-bolt/wiki/User-testing-evaluation-summary/_edit)  
  • [Prototype #1](https://github.com/deco3500-2019/Lightning-bolt/wiki/Prototype-1)  
  • [Interview #1](https://github.com/deco3500-2019/Lightning-bolt/wiki/Interview-Summary-1)  
  • [Interview #2](https://github.com/deco3500-2019/Lightning-bolt/wiki/Interview-Summary-2)  
