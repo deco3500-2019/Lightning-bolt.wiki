@@ -34,20 +34,12 @@ Due to this outcome, it can be proven to support the decision of implementing a 
 
 * Towards suicide prevention: early detection of depression on social media
 Link: https://repositori.upf.edu/bitstream/handle/10230/33315/freire_insci_towards.pdf?sequence=1&isAllowed=y
-
-### Abstract:
-
-The statistics presented by the World Health Organization inform that 90% of the suicides can be attributed to mental illnesses in high-income countries. Besides, previous studies concluded that people with mental illnesses tend to reveal their mental condition on social media, as a way of relief. Thus, the main objective of this work is the analysis of the messages that a user posts online, sequentially through a time period, and detect as soon as possible if this user is at risk of depression. This paper is a preliminary attempt to minimize measures that penalize the delay in detecting positive cases. Our experiments underline the importance of an exhaustive sentiment analysis and a combination of learning algorithms to detect early symptoms of depression.
-
-### Research:
-
-This report is about a study to early detect users with depression through social media by using various methods and complex techniques.  This is achieved by using machine learning algorithms to seek depressive posts and hence seek people with depression through social media.  By learning these methods and techniques, potential ideas can be implemented to our design and significant progress can be made to make our design effective.  
-
+ 
+This report is about a study to early detect users with depression through social media by using various methods and complex techniques. These methods/techniques include exhaustive sentiment analysis and a combination of learning algorithms to detect early symptoms of depression.  This is achieved by using machine learning algorithms to seek depressive posts and hence seek people with depression through social media.  By learning these methods and techniques, potential ideas can be implemented to our design and significant progress can be made to make our design effective and thus alleviate depressive thoughts.  
 
 How is this helpful in our design? 
-The methods can be used to possibly detect people with depression on social media through complex algorithms from users’ posts. 
 
-Dimensionality reduction, text polarity, genetic algorithms
+These methods can be used to possibly detect people with depression on social media through complex algorithms from users’ posts.  However, due to the complexity of applying dimensionality reduction, text polarity and genetic algorithms, our team will not implement these features onto the application.  Instead, a feature where users can record their moods when they write a journal entry will be used.  This will be recorded onto a graph where users can view how their recent days have been.  If constant negative emotions have been recorded, a pop up will show to the user asking if they need mental help/support.  
 
 ## Online self‐help tools for the relatives of persons with depression – a feasibility study
 
