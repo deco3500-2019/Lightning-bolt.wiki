@@ -23,4 +23,4 @@
  • [Prototype #3](https://github.com/deco3500-2019/Lightning-bolt/wiki/Prototype-3)  
  • [Showcase material](https://github.com/deco3500-2019/Lightning-bolt/wiki/Promotional-material)     
  • [Showcase feedback](https://github.com/deco3500-2019/Lightning-bolt/wiki/Showcase-feedback)   
- • [Work Allocation](https://github.com/deco3500-2019/Lightning-bolt/wiki/Work-allocation)   
+ • [Work Allocation](https://github.com/deco3500-2019/Lightning-bolt/wiki/Team-members-&-Work-allocation)   
