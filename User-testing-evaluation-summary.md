@@ -71,6 +71,7 @@ Overall, over half of the participants stated that they will use the app frequen
 ![Imgur](https://imgur.com/PzHKoDk.png) 
 ![Imgur](https://imgur.com/Pq3D1G5.png) 
 
+The 3 images above are the sketch from user testing with people. It provides more visualising feedback from the participants, including the design of the icons, the login page, and the journal page.
 
 ## Evaluation for the first user testing 
 1. We apply light grey for the bottom bar instead of the original blue one 
