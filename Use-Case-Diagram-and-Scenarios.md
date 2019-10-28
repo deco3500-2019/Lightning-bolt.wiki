@@ -1,3 +1,5 @@
+This is our use case diagram and use case scenarios, which helped us better defined our target audience.
+
 ### Use Case Diagram
 
 ![Imgur](https://imgur.com/0plKW4G.png)  
