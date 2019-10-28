@@ -68,6 +68,8 @@ Overall, over half of the participants stated that they will use the app frequen
 5. Add back to each framework
 
 
+
+
 ## Evaluation for the first user testing 
 1. We apply light grey for the bottom bar instead of the original blue one 
 2. We include the support website URL in the ‘Support’ page so that the users can easily check for more information 
