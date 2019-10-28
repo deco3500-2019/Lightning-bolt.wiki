@@ -8,7 +8,7 @@ This study covers a number of methods for mitigating depression, with varying re
 * Direction to an Internet Support Group Compared With Online Expressive Writing for People With Depression And Anxiety: A Randomized Trial
 Link: http://discovery.ucl.ac.uk/1493112/1/Dean%20%282016%29%20Direction%20to%20an%20internet%20support%20group.pdf
 
-How is this research helpful in our design?
+### How is this research helpful in our design?
 
 This study compares expressive writing and an internet support group; there were no significant differences in effect between them, but the internet support group ran afoul of a number of problems in later stages of the study, therefore our team has concluded to focus mainly on expressive writing, rather than online help tools. 
 
@@ -18,7 +18,7 @@ This study compares expressive writing and an internet support group; there were
 
 Link: https://www-sciencedirect-com.ezproxy.library.uq.edu.au/science/article/pii/S0165032713004448
 
-How is this research helpful in our design? 
+### How is this research helpful in our design? 
 
 The study suggests that journal writing is effective, but not as much as other interventions and only while the journal is maintained; it does not have permanent effects, there methods to maintain users' motivation will be required in our application.
 
@@ -30,7 +30,7 @@ This article shows the study of how effective it is in sharing positive emotions
 
 This study has shown that participants reported more resilient cognitions on days they experienced more positive experiences.  Individuals reporting more positive experiences trended toward a more resilient mindset; PA accounted for this relationship. Shared enjoyment mediated the relationship between interpersonal events and PA. These findings suggest PA is integral to having a resilient mindset, and shared enjoyment is a potential mechanism that may influence PA. Level‐2 PRV for shared enjoyment, PA, and RC was 22%, 21%, and 55%, respectively. RC were associated with less depression and anxiety; and greater well‐being, vitality, and physical functioning at follow‐up.
 
-How is this research helpful in our design?
+### How is this research helpful in our design?
 
 Due to this outcome of the study, it can be proven to support the decision of implementing a feature to our application where users are not only be able to write a diary, but also be able to share those diaries to other users.  This way, users will be more open comfortable as other users share similar experiences.    
 
@@ -41,7 +41,7 @@ Link: https://repositori.upf.edu/bitstream/handle/10230/33315/freire_insci_towar
  
 This report is about a study to early detect users with depression through social media by using various methods and complex techniques. These methods/techniques include exhaustive sentiment analysis and a combination of learning algorithms to detect early symptoms of depression.  This is achieved by using machine learning algorithms to seek depressive posts and hence seek people with depression through social media.  By learning these methods and techniques, potential ideas can be implemented to our design and significant progress can be made to make our design effective and thus alleviate depressive thoughts.  
 
-How is this helpful in our design? 
+### How is this helpful in our design? 
 
 These methods can be used to possibly detect people with depression on social media through complex algorithms from users’ posts.  However, due to the complexity of applying dimensionality reduction, text polarity and genetic algorithms, our team will not implement these features onto the application.  Instead, a feature where users can record their moods when they write a journal entry will be used.  This will be recorded onto a graph where users can view how their recent days have been.  If constant negative emotions have been recorded, a pop up will show to the user asking if they need mental help/support.  
 
@@ -61,6 +61,6 @@ Methods include:
 * Theory of social integration 
 * Reduces isolation/loneliness
 
-How is this helpful in our design? 
+### How is this helpful in our design? 
 
 This study can support our decision for our application to include a feature for users to ask for support from online mental health support groups.
