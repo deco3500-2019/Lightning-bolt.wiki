@@ -5,12 +5,12 @@ Link: https://www.sciencedirect.com/science/article/pii/S0005796706001781
 
 This study covers a number of methods for mitigating depression, with varying results (i.e. support groups, expressive writing, journal writing, bibliotherapy, and a brief cognitive-behavioural therapy program)
 
-We planned to implement journal writing function in the 
-
 * Direction to an Internet Support Group Compared With Online Expressive Writing for People With Depression And Anxiety: A Randomized Trial
 Link: http://discovery.ucl.ac.uk/1493112/1/Dean%20%282016%29%20Direction%20to%20an%20internet%20support%20group.pdf
 
-This study compares expressive writing and an internet support group; there were no significant differences in effect between them, but the internet support group ran afoul of a number of problems in later stages of the study:
+How is this research helpful in our design?
+
+This study compares expressive writing and an internet support group; there were no significant differences in effect between them, but the internet support group ran afoul of a number of problems in later stages of the study, therefore our team has concluded to focus mainly on expressive writing, rather than online help tools. 
 
 ## Study suggests high effectiveness for depression:
 
@@ -18,7 +18,9 @@ This study compares expressive writing and an internet support group; there were
 
 Link: https://www-sciencedirect-com.ezproxy.library.uq.edu.au/science/article/pii/S0165032713004448
 
-The study suggests that journal writing is effective, but not as much as other interventions and only while the journal is maintained; it does not have permanent effects
+How is this research helpful in our design? 
+
+The study suggests that journal writing is effective, but not as much as other interventions and only while the journal is maintained; it does not have permanent effects, there methods to maintain users' motivation will be required in our application.
 
 ## Sharing Positive Experiences Boosts Resilient Thinking: Everyday Benefits of Social Connection and Positive Emotion in a Community Sample
 
@@ -28,7 +30,9 @@ This article shows the study of how effective it is in sharing positive emotions
 
 This study has shown that participants reported more resilient cognitions on days they experienced more positive experiences.  Individuals reporting more positive experiences trended toward a more resilient mindset; PA accounted for this relationship. Shared enjoyment mediated the relationship between interpersonal events and PA. These findings suggest PA is integral to having a resilient mindset, and shared enjoyment is a potential mechanism that may influence PA. Level‐2 PRV for shared enjoyment, PA, and RC was 22%, 21%, and 55%, respectively. RC were associated with less depression and anxiety; and greater well‐being, vitality, and physical functioning at follow‐up.
 
-Due to this outcome, it can be proven to support the decision of implementing a feature to our application where users are able to write a diary, and be able to share to other users.  
+How is this research helpful in our design?
+
+Due to this outcome of the study, it can be proven to support the decision of implementing a feature to our application where users are not only be able to write a diary, but also be able to share those diaries to other users.  This way, users will be more open comfortable as other users share similar experiences.    
 
 ## People’s attitude towards writing diaries  
 
@@ -57,27 +61,6 @@ Methods include:
 * Theory of social integration 
 * Reduces isolation/loneliness
 
-This study can support our decision for our application to include a feature for users to ask for support from online mental health support groups.  
+How is this helpful in our design? 
 
-## Maintaining Mental Health Through Positive Writing: Effects of a Resource Diary on Depression and Emotion Regulation
-
-Link: https://onlinelibrary-wiley-com.ezproxy.library.uq.edu.au/doi/full/10.1002/jclp.22463
-
-### Abstract
-
-### Objective
-
-The present study investigated the beneficial effects of the resource‐oriented positive writing intervention resource diary (RD) on mental health variables among patients recently discharged from psychiatric inpatient treatment.
-
-### Method
-
-Eighty‐nine patients were randomly assigned to either an intervention group completing RD over the course of 4 weeks (n = 45) or a control group receiving no intervention (n = 44). To measure changes in mental health, patients filled out a number of self‐report questionnaires on depression, emotion regulation, and resource activation before and after the intervention. 
-
-### Results
-
-Participants completing RD had significantly lower depression scores than controls and reported an increased use of the functional emotion regulation strategy “reappraisal” 5 weeks after discharge. A decreased use of the dysfunctional strategy “expressive suppression” was found in the female subsample. No differences were found for resource activation.
-
-### Conclusion
-
-These findings suggest that a resource‐oriented positive writing intervention has potential for stabilizing mental health after psychiatric discharge and could therefore present an economical alternative or addition to established aftercare programs.
-
+This study can support our decision for our application to include a feature for users to ask for support from online mental health support groups.
